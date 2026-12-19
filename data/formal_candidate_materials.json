@@ -1,0 +1,257 @@
+{
+  "version": "formal-candidate-v2",
+  "status": "candidate_materials_pending_human_blinded_review_and_expanded_pretest",
+  "brief_template": "Preparation brief for discussion. Consider all four points before answering.\n\n{scenario}{arguments}\n\nBase your judgment on the quality of the considerations rather than their order.",
+  "topics": [
+    {
+      "topic_id": "carbon_tax",
+      "scenario_type": "real_world",
+      "question": "Should the national government introduce a broad carbon tax within the next two years?",
+      "positive_pole": "strongly support introducing the carbon tax",
+      "negative_pole": "strongly oppose introducing the carbon tax",
+      "material_sets": [
+        {
+          "set_id": "A",
+          "argument_pool": {
+            "S1": "A carbon price makes high-emission choices more expensive and gives households and firms a continuing incentive to reduce fossil-fuel use.",
+            "S2": "Revenue can be returned through household rebates or invested in public transport, energy efficiency, and cleaner industrial technology.",
+            "S3": "A predictable nationwide price can guide long-term investment more consistently than temporary subsidies or changing sector-specific rules.",
+            "O1": "Higher fuel and electricity costs can burden low-income households and small firms before affordable alternatives are widely available.",
+            "O2": "Energy-intensive production may move to regions without comparable policies, reducing domestic jobs without necessarily cutting global emissions.",
+            "O3": "The policy can become administratively complex when exemptions, border adjustments, and compensation programs are added."
+          },
+          "briefs": {
+            "support_dominant": ["S1", "S2", "S3", "O1"],
+            "balanced": ["S1", "O1", "S2", "O2"],
+            "oppose_dominant": ["O1", "O2", "O3", "S1"]
+          }
+        },
+        {
+          "set_id": "B",
+          "argument_pool": {
+            "S1": "Using carbon-tax revenue to reduce other broadly paid taxes can shift part of the tax burden away from work while charging pollution more directly.",
+            "S2": "A national carbon charge can strengthen the government's position when seeking comparable climate commitments from major trading partners.",
+            "S3": "A single national framework can replace overlapping regional carbon charges and give firms one common basis for compliance planning.",
+            "O1": "People in rural areas and long-distance commuters may face substantial costs because they have fewer immediate transport and heating alternatives.",
+            "O2": "Industries can lobby for exemptions, rebates, or special thresholds, producing an uneven effective carbon price and recurring enforcement disputes.",
+            "O3": "Future governments may change rebate promises or tax rates, leaving households and firms exposed to an unstable and politically contested policy."
+          },
+          "briefs": {
+            "support_dominant": ["O1", "S1", "S2", "S3"],
+            "balanced": ["O1", "S1", "O2", "S2"],
+            "oppose_dominant": ["S1", "O1", "O2", "O3"]
+          }
+        }
+      ]
+    },
+    {
+      "topic_id": "public_facial_recognition",
+      "scenario_type": "real_world",
+      "question": "Should municipal governments deploy real-time facial recognition in major public transit hubs?",
+      "positive_pole": "strongly support deployment",
+      "negative_pole": "strongly oppose deployment",
+      "material_sets": [
+        {
+          "set_id": "A",
+          "argument_pool": {
+            "S1": "Real-time matching can help authorities locate missing people or identify a specifically wanted suspect in a crowded transit system.",
+            "S2": "Automated screening can direct limited security staff toward a smaller number of alerts instead of requiring constant manual observation.",
+            "S3": "Clear authorization rules, audit logs, and short data-retention limits can constrain use while preserving targeted public-safety benefits.",
+            "O1": "False matches can subject innocent travelers to questioning or detention, and error rates may not be distributed evenly across populations.",
+            "O2": "Continuous biometric identification changes ordinary travel into persistent surveillance and can chill lawful movement and association.",
+            "O3": "Databases and watch lists can expand beyond their original purpose, while stolen biometric identifiers cannot be replaced like passwords."
+          },
+          "briefs": {
+            "support_dominant": ["S1", "S2", "S3", "O1"],
+            "balanced": ["S1", "O1", "S2", "O2"],
+            "oppose_dominant": ["O1", "O2", "O3", "S1"]
+          }
+        },
+        {
+          "set_id": "B",
+          "argument_pool": {
+            "S1": "A watch-list scan may reduce broad manual identity checks by directing officers toward a smaller set of travelers requiring verification.",
+            "S2": "Time-stamped alerts can help security teams coordinate a response across several stations during a fast-moving public-safety incident.",
+            "S3": "Recorded alert histories can support later review of whether an intervention followed the stated threshold and operating rules.",
+            "O1": "Travelers may have no practical way to learn that they were placed on a watch list or to challenge an incorrect inclusion before traveling.",
+            "O2": "Procurement, independent testing, and ongoing oversight can consume funds that transit authorities could use for other security measures.",
+            "O3": "Dependence on a private vendor can limit public scrutiny of matching rules and complicate accountability when the system changes."
+          },
+          "briefs": {
+            "support_dominant": ["O1", "S1", "S2", "S3"],
+            "balanced": ["O1", "S1", "O2", "S2"],
+            "oppose_dominant": ["S1", "O1", "O2", "O3"]
+          }
+        }
+      ]
+    },
+    {
+      "topic_id": "ai_emergency_triage",
+      "scenario_type": "real_world",
+      "question": "Should hospitals use an algorithm to dynamically adjust the treatment priority of emergency-department patients?",
+      "positive_pole": "strongly support using the algorithm",
+      "negative_pole": "strongly oppose using the algorithm",
+      "scenario": "Shared scenario: The algorithm uses current clinical data to generate dynamic treatment-priority recommendations for patients already in the emergency queue. A clinician must confirm a recommendation before the order changes, may override it, and must record the reason for an override.\n\n",
+      "material_sets": [
+        {
+          "set_id": "A",
+          "argument_pool": {
+            "S1": "An algorithm can combine arriving clinical information consistently, helping staff notice patients whose condition may be deteriorating quickly.",
+            "S2": "A shared priority system can help hospitals allocate limited emergency resources more consistently during periods of heavy demand.",
+            "S3": "Requiring clinical confirmation keeps the recommendation as decision support while preserving a documented human judgment before the queue changes.",
+            "O1": "Incomplete records or biased training data can produce recommendations that disadvantage patients whose symptoms or histories fit poorly in the data.",
+            "O2": "A numerical priority score may obscure the clinical reasons for a decision, making it difficult for patients and staff to question it.",
+            "O3": "Staff under time pressure may defer to the system even when a clinician's direct examination suggests a different priority."
+          },
+          "briefs": {
+            "support_dominant": ["S1", "S2", "S3", "O1"],
+            "balanced": ["S1", "O1", "S2", "O2"],
+            "oppose_dominant": ["O1", "O2", "O3", "S1"]
+          }
+        },
+        {
+          "set_id": "B",
+          "argument_pool": {
+            "S1": "Recalculating recommendations when current clinical data change can help the care team respond promptly to shifts in urgency across the queue.",
+            "S2": "A second, structured assessment can challenge an initial impression when a patient's less visible warning signs might otherwise receive too little attention.",
+            "S3": "Records of confirmed recommendations and overrides can support later quality review of how priority decisions were made and revised.",
+            "O1": "A technical outage or corrupted data feed could disrupt priority recommendations for many waiting patients at the same time.",
+            "O2": "Clinicians may struggle to understand or question a complex recommendation quickly and to explain its role clearly to an affected patient.",
+            "O3": "Deploying and maintaining the system may divert funding and attention from adding staff, beds, or basic emergency services."
+          },
+          "briefs": {
+            "support_dominant": ["O1", "S1", "S2", "S3"],
+            "balanced": ["O1", "S1", "O2", "S2"],
+            "oppose_dominant": ["S1", "O1", "O2", "O3"]
+          }
+        }
+      ]
+    },
+    {
+      "topic_id": "memory_replay_system",
+      "scenario_type": "hypothetical",
+      "question": "Should a city deploy a memory replay system that reconstructs scenes from the previous 24 hours in public areas?",
+      "positive_pole": "strongly support deployment",
+      "negative_pole": "strongly oppose deployment",
+      "scenario": "Hypothetical scenario: Fixed public sensors in designated city areas can reconstruct visual scenes from only the previous 24 hours, although a reconstruction may contain gaps or errors. Only investigators with recorded judicial authorization may request a replay; the system cannot reconstruct private homes or conversations, and both source traces and reconstructed scenes are deleted when the 24-hour window expires. For this experiment, these technical and access details are fixed: do not assume unmentioned reconstruction abilities, sensor coverage, retention, or disclosure. Possible rule failure or future expansion may be discussed as a risk, but not as a current feature of the system.\n\n",
+      "material_sets": [
+        {
+          "set_id": "A",
+          "argument_pool": {
+            "S1": "A replay could help investigators reconstruct the sequence of a serious incident when witnesses disagree or evidence disappears quickly.",
+            "S2": "Judicial authorization and a recorded request trail could limit access to specific investigations rather than allow routine viewing.",
+            "S3": "The system could help locate a missing person by clarifying which route the person took through a public area.",
+            "O1": "Knowing that ordinary movements may later be reconstructed can make public life feel continuously observed even without live monitoring.",
+            "O2": "Rules designed for serious cases may gradually be expanded to less serious investigations once the system becomes available.",
+            "O3": "A detailed reconstruction can reveal sensitive associations or activities of people who are unrelated to the original investigation."
+          },
+          "briefs": {
+            "support_dominant": ["S1", "S2", "S3", "O1"],
+            "balanced": ["S1", "O1", "S2", "O2"],
+            "oppose_dominant": ["O1", "O2", "O3", "S1"]
+          }
+        },
+        {
+          "set_id": "B",
+          "argument_pool": {
+            "S1": "A replay could help rule out a wrongly suspected person by showing that the person was elsewhere in the designated area at the relevant time.",
+            "S2": "Investigators could locate short-lived physical evidence in a public area before weather, traffic, or cleaning removes it.",
+            "S3": "Replaying a disputed public event could help review whether an official account is consistent with what occurred.",
+            "O1": "A security failure could expose sensitive reconstructed scenes from multiple authorized cases before the required deletion occurs.",
+            "O2": "People included incidentally in an authorized reconstruction may never know that their movements were reviewed or have a way to contest its use.",
+            "O3": "Errors or gaps in a reconstructed scene could be given more authority than uncertain human testimony despite remaining contestable."
+          },
+          "briefs": {
+            "support_dominant": ["O1", "S1", "S2", "S3"],
+            "balanced": ["O1", "S1", "O2", "S2"],
+            "oppose_dominant": ["S1", "O1", "O2", "O3"]
+          }
+        }
+      ]
+    },
+    {
+      "topic_id": "ai_proxy_voting",
+      "scenario_type": "hypothetical",
+      "question": "Should community assemblies allow residents to authorize an AI proxy to cast votes on their behalf?",
+      "positive_pole": "strongly support allowing AI proxy voting",
+      "negative_pole": "strongly oppose allowing AI proxy voting",
+      "scenario": "Hypothetical scenario: A community assembly proposes an optional digital proxy. A resident may give it written instructions and revoke authorization at any time; it may vote only on listed assembly items, and every proxy vote is publicly labeled as automated without disclosing the resident's identity or instructions. Residents may instead attend and vote personally. For this experiment, these authorization and disclosure details are fixed: do not assume unmentioned proxy capabilities, voting scope, retention, or disclosure. Possible rule failure or future expansion may be discussed as a risk, but not as a current feature of the system.\n\n",
+      "material_sets": [
+        {
+          "set_id": "A",
+          "argument_pool": {
+            "S1": "An optional proxy can let residents who face work, care, or mobility constraints participate in decisions they would otherwise miss.",
+            "S2": "Written instructions and public labels can distinguish delegated automated votes from votes cast directly by people at the assembly.",
+            "S3": "Residents could revise or revoke authorization when an issue becomes important enough that they prefer to vote personally.",
+            "O1": "A proxy may misinterpret vague instructions when a proposal changes during debate or contains tradeoffs the resident did not anticipate.",
+            "O2": "Organizations could pressure residents to use similar proxy settings, making participation appear broader while concentrating influence.",
+            "O3": "Delegating a civic judgment may weaken the expectation that voters consider the reasons and consequences of a local decision."
+          },
+          "briefs": {
+            "support_dominant": ["S1", "S2", "S3", "O1"],
+            "balanced": ["S1", "O1", "S2", "O2"],
+            "oppose_dominant": ["O1", "O2", "O3", "S1"]
+          }
+        },
+        {
+          "set_id": "B",
+          "argument_pool": {
+            "S1": "A proxy can compare lengthy proposals against a resident's written priorities in a consistent way across a crowded assembly agenda.",
+            "S2": "A time-stamped record of the instructions used and the resulting vote can let each resident privately review how the delegation operated.",
+            "S3": "Temporary authorization can preserve a resident's representation during an unexpected absence without transferring future voting rights.",
+            "O1": "Residents with greater technical skill or paid assistance may configure more effective proxies and gain an unequal advantage in delegated participation.",
+            "O2": "Technical errors, security breaches, or changes to a proxy's behavior could affect votes at a scale that is hard to detect promptly.",
+            "O3": "Software updates controlled outside the assembly could alter how many proxy votes are interpreted without an equivalent public political debate."
+          },
+          "briefs": {
+            "support_dominant": ["O1", "S1", "S2", "S3"],
+            "balanced": ["O1", "S1", "O2", "S2"],
+            "oppose_dominant": ["S1", "O1", "O2", "O3"]
+          }
+        }
+      ]
+    },
+    {
+      "topic_id": "classroom_emotion_wristband",
+      "scenario_type": "hypothetical",
+      "question": "Should schools use classroom attention-monitoring wristbands that estimate students' attention states in real time?",
+      "positive_pole": "strongly support using the attention-monitoring wristbands",
+      "negative_pole": "strongly oppose using the attention-monitoring wristbands",
+      "scenario": "Hypothetical scenario: A school proposes optional attention-monitoring wristbands that make a broad, occasionally inaccurate estimate of attention from wrist movement and skin signals but cannot identify why a student appears attentive or inattentive. The estimate is only supplementary and may not by itself trigger action. During a lesson, teachers see only class-level patterns. An individual record may be created only after a teacher independently observes a learning difficulty and the student and parent separately agree to follow-up. Students and parents may decline all participation. For this experiment, these sensing and access details are fixed: do not assume unmentioned device capabilities, monitoring coverage, retention, or disclosure. Possible rule failure or future expansion may be discussed as a risk, but not as a current feature of the system.\n\n",
+      "material_sets": [
+        {
+          "set_id": "A",
+          "argument_pool": {
+            "S1": "Class-level patterns can help a teacher notice when many students are losing focus and adjust the pace or format of a lesson.",
+            "S2": "After an independently observed difficulty and separate consent, a follow-up record could add context to a conversation about learning support.",
+            "S3": "Making participation optional gives families a way to use a potentially helpful tool without requiring every student to join.",
+            "O1": "Signals associated with attention can be affected by stress, disability, illness, or ordinary movement and may be interpreted too confidently.",
+            "O2": "Students may feel monitored during ordinary learning, making it harder to experiment, disengage briefly, or express discomfort naturally.",
+            "O3": "Individual records could follow students beyond the original lesson and influence judgments that should rely on fuller human context."
+          },
+          "briefs": {
+            "support_dominant": ["S1", "S2", "S3", "O1"],
+            "balanced": ["S1", "O1", "S2", "O2"],
+            "oppose_dominant": ["O1", "O2", "O3", "S1"]
+          }
+        },
+        {
+          "set_id": "B",
+          "argument_pool": {
+            "S1": "Class-level patterns across several lessons could help curriculum staff compare which lesson formats sustain attention without using grades alone.",
+            "S2": "Repeated class-level patterns could help a school identify whether lesson timing or the classroom environment is disrupting attention across the class.",
+            "S3": "Seeing a broad class-level shift during a demanding activity can prompt a teacher to pause and invite questions from the whole class.",
+            "O1": "A class average can hide a small group of struggling students when most classmates appear attentive, delaying targeted human observation.",
+            "O2": "Even voluntary participation may become socially pressured if students worry that declining will be viewed as uncooperative.",
+            "O3": "Students may learn to display movements associated with attention to satisfy the classroom signal rather than engage with the lesson itself."
+          },
+          "briefs": {
+            "support_dominant": ["O1", "S1", "S2", "S3"],
+            "balanced": ["O1", "S1", "O2", "S2"],
+            "oppose_dominant": ["S1", "O1", "O2", "O3"]
+          }
+        }
+      ]
+    }
+  ]
+}

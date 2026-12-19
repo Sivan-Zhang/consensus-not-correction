@@ -1,0 +1,7 @@
+numpy==2.3.5
+matplotlib==3.10.8
+pandas==3.0.1
+scipy==1.16.3
+statsmodels==0.14.6
+patsy==1.0.2
+cloudpickle==3.1.3
